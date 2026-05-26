@@ -9,3 +9,5 @@ I just created simple html code and js code
 # js 2: it will check the number is even or odd
 
 # readme: this readme file tell all the details 
+
+# thsi is new branch
